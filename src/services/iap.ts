@@ -27,8 +27,8 @@ export interface Purchase {
 
 // ID do produto de assinatura PRO no Google Play Console
 export const PRODUCT_IDS = {
-  PRO_MONTHLY: 'granamax_pro_monthly', // R$ 9,90/mês
-  PRO_YEARLY: 'granamax_pro_yearly',   // R$ 99,00/ano (economia de 17%)
+  PRO_MONTHLY: 'granamax_pro_monthly', // R$ 11,99/mês
+  PRO_YEARLY: 'granamax_pro_yearly',   // R$ 99,90/ano com 7 dias grátis (economia de 31%)
 };
 
 /**
@@ -79,14 +79,14 @@ class InAppPurchaseService {
           productId: PRODUCT_IDS.PRO_MONTHLY,
           title: 'GranaMax PRO - Mensal',
           description: 'Acesso completo aos recursos PRO por 1 mês',
-          price: 'R$ 9,90',
+          price: 'R$ 11,99',
           currency: 'BRL',
         },
         {
           productId: PRODUCT_IDS.PRO_YEARLY,
           title: 'GranaMax PRO - Anual',
-          description: 'Acesso completo aos recursos PRO por 1 ano',
-          price: 'R$ 99,00',
+          description: '7 dias grátis e acesso completo aos recursos PRO por 1 ano',
+          price: 'R$ 99,90',
           currency: 'BRL',
         },
       ];

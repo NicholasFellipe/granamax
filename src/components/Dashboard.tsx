@@ -789,7 +789,7 @@ export function Dashboard({ user, onSignOut, onUpgradeToPro }: DashboardProps) {
                     onClick={onUpgradeToPro}
                     icon={<Crown size={18} />}
                   >
-                    Ativar GranaMax PRO — a partir de R$ 7,49/mês
+                    Ativar GranaMax PRO — a partir de R$ 8,33/mês (7 dias grátis)
                   </Button>
                 </div>
               </Card>

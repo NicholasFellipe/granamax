@@ -21,7 +21,7 @@ const faqs = [
   {
     question: 'Como funciona o GranaMax PRO?',
     answer:
-      'No plano Grátis você registra até 50 despesas e 10 receitas com orçamento diário e gráficos. O GranaMax PRO (R$ 9,90/mês ou R$ 89,90/ano) libera lançamentos ilimitados, comando por voz com IA, simulador avançado, carteira completa, previsões inteligentes, alertas ilimitados, suporte prioritário e experiência sem anúncios.',
+      'No plano Grátis você registra até 50 despesas e 10 receitas com orçamento diário e gráficos. O GranaMax PRO (R$ 11,99/mês ou R$ 99,90/ano com 7 dias grátis) libera lançamentos ilimitados, comando por voz com IA, simulador avançado, carteira completa, previsões inteligentes, alertas ilimitados, suporte prioritário e experiência sem anúncios.',
   },
 ];
 
@@ -238,7 +238,7 @@ export function LandingPage({ onGetStarted }: LandingPageProps) {
 
             <div className="plan-card plan-card-featured">
               <div className="plan-header">
-                <p className="plan-meta">Completo · Sem anúncios</p>
+                <p className="plan-meta">7 dias grátis no anual · Sem anúncios</p>
                 <h3 className="plan-name">GranaMax PRO</h3>
                 <p className="plan-desc">
                   Para quem quer lançamentos ilimitados, comandos por voz com IA,
@@ -247,8 +247,8 @@ export function LandingPage({ onGetStarted }: LandingPageProps) {
               </div>
 
               <div className="plan-price">
-                <span className="plan-amount">R$ 9,90</span>
-                <span className="plan-period">/mês · ou R$ 89,90/ano</span>
+                <span className="plan-amount">R$ 11,99</span>
+                <span className="plan-period">/mês · ou R$ 99,90/ano (7 dias grátis)</span>
               </div>
 
               <ul className="plan-features">

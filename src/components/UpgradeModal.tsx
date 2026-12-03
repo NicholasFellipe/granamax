@@ -96,8 +96,8 @@ export function UpgradeModal({
               </h3>
               <p className="modal-subtitle">
                 {user.isPro
-                  ? `Plano ativo: ${user.proPlan === 'yearly' ? 'Anual (R$ 89,90/ano)' : 'Mensal (R$ 9,90/mês)'}`
-                  : 'Inteligência patrimonial, previsões com IA e controle total sem anúncios'}
+                  ? `Plano ativo: ${user.proPlan === 'yearly' ? 'Anual (R$ 99,90/ano)' : 'Mensal (R$ 11,99/mês)'}`
+                  : '7 dias grátis no plano anual · Lançamento por voz com IA, previsões e controle total sem anúncios'}
               </p>
             </div>
           </div>
@@ -132,7 +132,7 @@ export function UpgradeModal({
                 )}
               </div>
               <div className="plan-option-price">
-                <strong>R$ 9,90</strong>
+                <strong>R$ 11,99</strong>
                 <span>/mês</span>
               </div>
               <p className="plan-option-desc">Flexibilidade total, cancele quando quiser.</p>
@@ -145,14 +145,14 @@ export function UpgradeModal({
             >
               <div className="plan-option-top">
                 <span className="plan-option-name">Plano Anual</span>
-                <span className="plan-discount-tag">Economize 24%</span>
+                <span className="plan-discount-tag">7 dias grátis · -31%</span>
               </div>
               <div className="plan-option-price">
-                <strong>R$ 89,90</strong>
+                <strong>R$ 99,90</strong>
                 <span>/ano</span>
               </div>
               <p className="plan-option-desc">
-                Equivalente a R$ 7,49/mês com acesso completo a todas as ferramentas PRO.
+                7 dias grátis para testar · Equivalente a R$ 8,33/mês com acesso completo a todas as ferramentas PRO.
               </p>
             </button>
           </div>
@@ -232,11 +232,11 @@ export function UpgradeModal({
                   ? user.proPlan === selectedPlan
                     ? 'Plano atual ativo'
                     : selectedPlan === 'yearly'
-                      ? 'Mudar para Anual (R$ 89,90/ano)'
-                      : 'Mudar para Mensal (R$ 9,90/mês)'
+                      ? 'Mudar para Anual (R$ 99,90/ano)'
+                      : 'Mudar para Mensal (R$ 11,99/mês)'
                   : selectedPlan === 'yearly'
-                    ? 'Ativar PRO Anual — R$ 89,90/ano'
-                    : 'Ativar PRO Mensal — R$ 9,90/mês'}
+                    ? 'Começar 7 dias grátis — R$ 99,90/ano'
+                    : 'Ativar PRO Mensal — R$ 11,99/mês'}
               </Button>
             </div>
           </div>
