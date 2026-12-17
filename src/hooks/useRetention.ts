@@ -160,20 +160,6 @@ export function useRetention(userId: string | undefined) {
     return alertList;
   }, [insights, balance]);
 
-  // 🎯 META DIÁRIA
-  const dailyBudget = useMemo(() => {
-    const daysRemaining = insights.daysRemaining;
-    const safeAmount = balance * 0.7; // 70% do saldo disponível para gastar
-    const dailyLimit = daysRemaining > 0 ? safeAmount / daysRemaining : 0;
-
-    return {
-      limit: dailyLimit,
-      spent: insights.todayExpenses,
-      remaining: Math.max(0, dailyLimit - insights.todayExpenses),
-      percentage: dailyLimit > 0 ? (insights.todayExpenses / dailyLimit) * 100 : 0,
-    };
-  }, [insights, balance]);
-
   // 🏆 CONQUISTAS
   const achievements = useMemo(() => {
     const achievementList: Array<{
@@ -223,7 +209,7 @@ export function useRetention(userId: string | undefined) {
       {
         id: 'budget-master',
         title: 'Mestre do Orçamento',
-        description: 'Fique abaixo da meta diária por 5 dias',
+        description: 'Mantenha seus gastos dentro do orçamento mensal',
         icon: '👑',
         unlocked: false, // Implementar lógica de streak de orçamento
       },
@@ -235,7 +221,6 @@ export function useRetention(userId: string | undefined) {
   return {
     insights,
     alerts,
-    dailyBudget,
     achievements,
   };
 }

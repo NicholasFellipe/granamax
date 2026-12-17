@@ -26,7 +26,7 @@ const COMPARISON_ROWS: Array<{
   pro: string | boolean;
 }> = [
   { feature: 'Registro de despesas e receitas', free: '50 despesas / 10 receitas', pro: 'Ilimitados' },
-  { feature: 'Orçamento diário, mensal e recorrências', free: true, pro: true },
+  { feature: 'Orçamento mensal e transações recorrentes', free: true, pro: true },
   { feature: 'Lançamento por voz com IA', free: false, pro: true },
   { feature: 'Simulador de investimentos avançado (IPCA + IR + cenários)', free: false, pro: true },
   { feature: 'Controle completo de carteira (6 classes de ativos)', free: false, pro: true },

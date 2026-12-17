@@ -11,7 +11,7 @@ const faqs = [
   {
     question: 'O GranaMax é realmente gratuito para começar?',
     answer:
-      'Sim. Você pode registrar suas receitas e despesas, acompanhar gráficos semanais, definir sua meta diária e receber alertas inteligentes sem pagar nada e sem cadastrar cartão de crédito.',
+      'Sim. Você pode registrar suas receitas e despesas, acompanhar gráficos semanais, definir seu orçamento mensal e receber alertas inteligentes sem pagar nada e sem cadastrar cartão de crédito.',
   },
   {
     question: 'Consigo entrar rapidamente com minha conta Google?',
@@ -21,7 +21,7 @@ const faqs = [
   {
     question: 'Como funciona o GranaMax PRO?',
     answer:
-      'No plano Grátis você registra até 50 despesas e 10 receitas com orçamento diário e gráficos. O GranaMax PRO (R$ 11,99/mês ou R$ 99,90/ano com 7 dias grátis) libera lançamentos ilimitados, comando por voz com IA, simulador avançado, carteira completa, previsões inteligentes, alertas ilimitados, suporte prioritário e experiência sem anúncios.',
+      'No plano Grátis você registra até 50 despesas e 10 receitas com orçamento mensal e gráficos. O GranaMax PRO (R$ 11,99/mês ou R$ 99,90/ano com 7 dias grátis) libera lançamentos ilimitados, comando por voz com IA, simulador avançado, carteira completa, previsões inteligentes, alertas ilimitados, suporte prioritário e experiência sem anúncios.',
   },
 ];
 
@@ -81,8 +81,8 @@ export function LandingPage({ onGetStarted }: LandingPageProps) {
                 Cuide do seu dinheiro com leveza e faça sobrar todo mês.
               </h1>
               <p className="hero-subtitle">
-                Acompanhe seus gastos do dia a dia sem planilhas complicadas, veja
-                quanto pode gastar hoje com tranquilidade e comece a construir sua
+                Acompanhe seus gastos do dia a dia sem planilhas complicadas, defina
+                seu orçamento mensal com tranquilidade e comece a construir sua
                 reserva.
               </p>
               <div className="hero-actions">
@@ -143,10 +143,10 @@ export function LandingPage({ onGetStarted }: LandingPageProps) {
 
             <article className="bento-card">
               <span className="bento-number">02.</span>
-              <h3>Saiba quanto pode gastar hoje</h3>
+              <h3>Defina seu orçamento do mês</h3>
               <p>
-                Calculamos uma meta diária realista com base no seu saldo para você
-                atravessar o mês com tranquilidade.
+                Estabeleça um limite mensal realista e acompanhe o progresso dos seus
+                gastos para atravessar o mês com tranquilidade.
               </p>
             </article>
 
@@ -221,7 +221,7 @@ export function LandingPage({ onGetStarted }: LandingPageProps) {
                 </li>
                 <li>
                   <Check size={18} className="plan-check" aria-hidden="true" />
-                  <span>Meta diária de gastos calculada automaticamente</span>
+                  <span>Orçamento mensal e controle de transações recorrentes</span>
                 </li>
                 <li>
                   <Check size={18} className="plan-check" aria-hidden="true" />

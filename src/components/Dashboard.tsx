@@ -29,7 +29,6 @@ import { CategoryBreakdown } from './CategoryBreakdown';
 import { InvestmentsPanel } from './InvestmentsPanel';
 import { RecurringTransactionsPanel } from './RecurringTransactionsPanel';
 import { AlertsPanel } from './AlertsPanel';
-import { DailyBudgetCard } from './DailyBudgetCard';
 import { MonthlyBudgetCard } from './MonthlyBudgetCard';
 import { AchievementsPanel } from './AchievementsPanel';
 import { InsightsCard } from './InsightsCard';
@@ -102,7 +101,7 @@ export function Dashboard({ user, onSignOut, onUpgradeToPro }: DashboardProps) {
     expenseCount,
     incomeCount,
   } = useTransactions(user.uid, user.isPro);
-  const { insights, alerts, dailyBudget, achievements } = useRetention(user.uid);
+  const { insights, alerts, achievements } = useRetention(user.uid);
   const {
     loading: monthlyBudgetLoading,
     getBudgetForMonth,
@@ -492,18 +491,15 @@ export function Dashboard({ user, onSignOut, onUpgradeToPro }: DashboardProps) {
 
               <AlertsPanel alerts={combinedAlerts} />
 
-              <div className="budgets-grid">
-                <DailyBudgetCard budget={dailyBudget} />
-                <MonthlyBudgetCard
-                  month={selectedMonth}
-                  monthLabel={currentMonthLabel}
-                  spent={monthlyExpenses}
-                  limit={activeMonthlyBudget ? activeMonthlyBudget.limit : null}
-                  loading={monthlyBudgetLoading}
-                  onSaveLimit={setMonthlyBudget}
-                  onRemoveLimit={deleteMonthlyBudget}
-                />
-              </div>
+              <MonthlyBudgetCard
+                month={selectedMonth}
+                monthLabel={currentMonthLabel}
+                spent={monthlyExpenses}
+                limit={activeMonthlyBudget ? activeMonthlyBudget.limit : null}
+                loading={monthlyBudgetLoading}
+                onSaveLimit={setMonthlyBudget}
+                onRemoveLimit={deleteMonthlyBudget}
+              />
 
               <div className="stats-grid">
                 <Card className="stat-card-primary">
