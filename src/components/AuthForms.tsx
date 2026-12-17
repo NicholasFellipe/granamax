@@ -69,6 +69,11 @@ export function AuthForms({ onSignIn, onSignUp, onGoogleSignIn }: AuthFormsProps
     <div className="auth-container">
       <div className="auth-card">
         <div className="auth-header">
+          <img
+            src="/assets/aistudio/WhatsApp_Image_2026-12-10_at_22.43.13_e904fb0c.jpeg"
+            alt="Logo GranaMax"
+            className="auth-logo"
+          />
           <h2 className="auth-title">{isSignUp ? 'Criar conta' : 'Entrar'}</h2>
           <p className="auth-subtitle">
             {isSignUp

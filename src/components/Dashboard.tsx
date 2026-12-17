@@ -2,7 +2,6 @@
 
 import { useState, useMemo } from 'react';
 import {
-  Wallet,
   TrendingUp,
   TrendingDown,
   Plus,
@@ -261,7 +260,11 @@ export function Dashboard({ user, onSignOut, onUpgradeToPro }: DashboardProps) {
         <div className="container">
           <div className="dashboard-nav">
             <div className="dashboard-brand">
-              <Wallet size={28} className="brand-icon" />
+              <img
+                src="/assets/aistudio/WhatsApp_Image_2026-12-10_at_22.43.13_e904fb0c.jpeg"
+                alt="Logo GranaMax"
+                className="brand-logo"
+              />
               <h1 className="brand-title">GranaMax</h1>
             </div>
             <div className="dashboard-user">

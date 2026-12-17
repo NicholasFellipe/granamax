@@ -23,6 +23,15 @@
   margin-bottom: 2rem;
 }
 
+.auth-logo {
+  width: 56px;
+  height: 56px;
+  border-radius: 0.875rem;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto 1rem;
+}
+
 .auth-title {
   font-family: 'Poppins', sans-serif;
   font-size: 2rem;

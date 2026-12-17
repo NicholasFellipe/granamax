@@ -37,7 +37,13 @@ export function LandingPage({ onGetStarted }: LandingPageProps) {
       <header className="landing-header">
         <div className="container landing-header-inner">
           <a href="#topo" className="landing-wordmark">
-            GranaMax
+            <img
+              src="/assets/aistudio/WhatsApp_Image_2026-12-10_at_22.43.13_e904fb0c.jpeg"
+              alt=""
+              aria-hidden="true"
+              className="landing-logo"
+            />
+            <span>GranaMax</span>
           </a>
 
           <nav className="landing-nav" aria-label="Navegação principal">
@@ -348,7 +354,15 @@ export function LandingPage({ onGetStarted }: LandingPageProps) {
       <footer className="landing-footer">
         <div className="container landing-footer-inner">
           <div className="footer-brand-block">
-            <span className="footer-wordmark">GranaMax</span>
+            <span className="footer-wordmark">
+              <img
+                src="/assets/aistudio/WhatsApp_Image_2026-12-10_at_22.43.13_e904fb0c.jpeg"
+                alt=""
+                aria-hidden="true"
+                className="footer-logo"
+              />
+              <span>GranaMax</span>
+            </span>
             <span className="footer-copy">
               © 2026 GranaMax · Controle financeiro simples e acessível
             </span>
